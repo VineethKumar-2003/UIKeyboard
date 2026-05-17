@@ -11,7 +11,7 @@ import SwiftUI
 struct UIKeyboardApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            SecondViewControllerPreview()
         }
     }
 }

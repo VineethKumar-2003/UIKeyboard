@@ -7,18 +7,11 @@
 
 import SwiftUI
 
-struct ContentView: View {
-    var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
+struct SecondViewControllerPreview: UIViewControllerRepresentable {
+    
+    func makeUIViewController(context: Context) -> SecondViewController {
+        return SecondViewController()
     }
-}
-
-#Preview {
-    ContentView()
+    
+    func updateUIViewController(_ uiViewController: SecondViewController, context: Context) { }
 }
